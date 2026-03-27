@@ -166,5 +166,3 @@ Query: User Query → Embed → Search → Retrieve → Generator → Final Answ
 - Agent → Reason → Decide → Act → Observe → Repeat → Answer → Autonomous & versatile  
 - Retrieval quality = Key for RAG performance  
 - Hybrid / Sequential / Parallel approaches used in production  
-
-> Ready for GitHub 🚀
